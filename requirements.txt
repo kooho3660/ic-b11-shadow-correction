@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+rasterio
+matplotlib
+netCDF4
+earthengine-api
+requests
+# step2_IC_hillshade.py, step9a (hillshade, lidar): ArcGIS Pro (arcpy with the Spatial Analyst extension)
